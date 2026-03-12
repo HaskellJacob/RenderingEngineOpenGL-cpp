@@ -1,0 +1,1 @@
+mklink /H "src/libassimp-6.dll" "lib/assimp-6.0.4/bin/libassimp-6.dll"

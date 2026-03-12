@@ -1,0 +1,11 @@
+{
+  "C_Cpp.default.compilerPath": "D:/bin/mingw-w64-x86_64-15.2.0/mingw64/bin/gcc.exe",
+  "C_Cpp.default.includePath": [
+    "D:/bin/mingw-w64-x86_64-15.2.0/mingw64/include",
+    "lib/glfw-3.4/include",
+    "lib/assimp-6.0.4/include",
+    "lib/glad-0.1.14a0/include",
+    "lib/glm-0.9.9.0/include",
+    "lib/stb/include"
+  ]
+}

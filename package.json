@@ -1,0 +1,8 @@
+{
+    "scripts": {
+        "make:compile": "mingw32-make",
+        "make:install-dll": "mingw32-make install-dll",
+        "make:run": "mingw32-make run",
+        "make:clean": "mingw32-make clean"
+    }
+}
